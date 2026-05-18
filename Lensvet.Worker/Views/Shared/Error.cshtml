@@ -1,0 +1,58 @@
+﻿@{
+    Layout = null;
+    var error = ViewData["Error"] as string ?? "An error occurred while processing your request.";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Error</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f0f2f5;
+        }
+
+        .error-container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            max-width: 500px;
+        }
+
+        h1 {
+            color: #dc2626;
+            margin-bottom: 20px;
+            font-size: 48px;
+        }
+
+        p {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+            a:hover {
+                text-decoration: underline;
+            }
+    </style>
+</head>
+<body>
+    <div class="error-container">
+        <h1>⚠️ Error</h1>
+        <p>@error</p>
+        <p><a href="/Worker/Login">← Back to Login</a></p>
+    </div>
+</body>
+</html>
